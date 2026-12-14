@@ -9,7 +9,26 @@ npm run dev        # http://localhost:5173
 npm run build      # static site in dist/
 ```
 
-## How bonds are classified (strongest → weakest)
+## Relationships (what they are to each other)
+
+Each line has a relationship from the companion lore map **Echo Codex** (`../WuwaLore`): a general type, a specific
+name ("Old friends", "Guide in the Domain") and one line of context, marked **Stated in game** (written from their
+own quotes, voice lines, stories or conversations) or **Inferred** (read from shared quests and affiliations).
+
+Types: Family · Other self · Close friends · Friends · Allies · Mentor & student · Colleagues ·
+Superior & subordinate · Rivals · Enemies · Acquaintances · Mentioned in game text · Crossed paths.
+
+Rules shared with Echo Codex:
+- Only a **named speaker** bringing the other up in the game text adds a mention; a passage that names two people
+  adds context, never a meeting. Narration and anonymous voices never count.
+- Pairs that only share quests are **Crossed paths** and hidden until turned on.
+- When a quest's cast lists only a qualified name such as "Lily (Rinascita)", its lines and name-drops belong to
+  that namesake, not the Resonator.
+
+The map can colour lines by relationship or by evidence, find the chain between two characters (**Connect two**),
+and open a random stated relationship (**Surprise me**).
+
+## Evidence: how bonds are classified (strongest → weakest)
 
 | Tier | Rule | Source on the wiki |
 |---|---|---|
@@ -33,6 +52,16 @@ Bond strength = family 40 · voice line 10 each · quest with dialogue 6–18 ·
 
 `scripts/` downloads raw wikitext through the MediaWiki API (cached in `scripts/raw/`), then builds
 `src/data/graph.json` and local portraits in `public/`.
+
+Updating both projects, in order:
+
+```bash
+npm run data                                   # here: wiki → graph.json
+cd ../WuwaLore && python3 -I scripts/import_bonds.py && python3 -I scripts/build_lore.py
+cd ../WuwaInteract && npm run data:relations   # relationship names back from Echo Codex → scripts/relations.json
+```
+
+New pairs get reviewed names in `../WuwaLore/scripts/bond_context.json` (types in `bond_types.json`).
 
 ```bash
 npm run data           # use cache, rebuild graph.json

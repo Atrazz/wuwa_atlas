@@ -206,7 +206,8 @@ for title, wt in quests_wt.items():
                          chapter=clean(ib.get("chapter", "")), act=clean(ib.get("act", "")),
                          actNum=clean(ib.get("actNum", "")), nation=clean(ib.get("nation", "")),
                          desc=clean(ib.get("description", "")), summary=summ, dialogue=dia,
-                         present=listed | speakers, prev=ib.get("prev", ""), next=ib.get("next", ""))
+                         present=listed | speakers, prev=ib.get("prev", ""), next=ib.get("next", ""),
+                         namesakes=set(namesakes))
     for s in speakers: speaker_quests[s] += 1
 
 
@@ -376,6 +377,8 @@ for q in quests.values():
         if not l or l[0] not in NODESET: continue
         for m in NAME_RE.finditer(l[1]):
             other = canon(m.group(1))
+            # "Ms. Lily" in a quest whose cast lists only "Lily (Rinascita)" names the namesake, not the Resonator
+            if other in q.get("namesakes", ()): continue
             if other != l[0]:
                 namedrops[(l[0], other, q["title"])].append((l[1], l[2], meta))
 
@@ -484,8 +487,38 @@ keep = {n for n in NODES if node_info[n]["playable"] or linked[n] >= 2}
 out_edges = [e for e in out_edges if e["source"] in keep and e["target"] in keep]
 nodes = [node_info[n] for n in NODES if n in keep]
 
+# ---------------------------------------------------------------- relationship names (Echo Codex)
+# scripts/relations.json comes from the sibling WuwaLore project (scripts/import_lore.py): a general type
+# ("Allies", "Mentor & student"…), a specific name and one line of context, stated in the game text or
+# inferred. Pairs that only share quests are "Crossed paths", as in Echo Codex.
+REL_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "relations.json")
+RELS = json.load(open(REL_FILE))["relations"] if os.path.exists(REL_FILE) else {}
+pair_key = lambda e: "|".join(sorted((e["source"], e["target"])))
+have = {pair_key(e) for e in out_edges}
+for key, r in sorted(RELS.items()):
+    a, b = key.split("|")
+    if key in have or a not in keep or b not in keep: continue
+    # Echo Codex's game-text rule: an attributed speaker naming the other adds a mention, not a meeting
+    said = [p for p in r["cited"] + r["gameText"] if p["speaker"] in (a, b)]
+    if not said: continue
+    out_edges.append(dict(source=a, target=b, family=[], dialogue=[], scene=[], voiceline=[],
+                          mention=[dict(**{"from": p["speaker"]}, to=b if p["speaker"] == a else a, kind="Game text",
+                                        title=p["chapter"], text=p["text"], url=p["url"], version=p["version"])
+                                   for p in said[:6]],
+                          strongest="mention", score=W["mention"] * min(len(said), 6), timeline=[],
+                          phoneTotal=0, talkTotal=0, callTotal=0, fromLore=True))
+for e in out_edges:
+    r = RELS.get(pair_key(e))
+    if r:
+        e["rel"] = {k: r[k] for k in ("type", "name", "ctx", "basis", "cited", "gameText", "gameTextTotal")}
+    else:
+        n = len(e["scene"])
+        e["rel"] = dict(type="Crossed paths", name="Crossed paths", basis="inferred", cited=[], gameText=[], gameTextTotal=0,
+                        ctx=f"In the same {'quest' if n == 1 else f'{n} quests'} without speaking to each other.")
+print("relations:", dict(collections.Counter(e["rel"]["type"] for e in out_edges)))
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
-json.dump(dict(nodes=nodes, links=out_edges, generated=datetime.date.today().isoformat(),
+json.dump(dict(nodes=nodes, links=out_edges, relationsFrom=RELS and "Echo Codex (WuwaLore)", generated=datetime.date.today().isoformat(),
                source=WIKI, pagesParsed=len(quests), mainQuests=len(mains)),
           open(OUT, "w"), ensure_ascii=False)
 c = collections.Counter(e["strongest"] for e in out_edges)

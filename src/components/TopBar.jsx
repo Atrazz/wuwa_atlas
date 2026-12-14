@@ -2,7 +2,7 @@ import { useMemo, useState, useRef, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import Avatar from './Avatar'
 
-export default function TopBar({ nodes, onPick, showNpc, setShowNpc, groupByNation, setGroupByNation, onRules, stats }) {
+export default function TopBar({ nodes, onPick, showNpc, setShowNpc, groupByNation, setGroupByNation, onRules, onPath, pathOpen, onSurprise, stats }) {
   const [q, setQ] = useState('')
   const [open, setOpen] = useState(false)
   const [idx, setIdx] = useState(0)
@@ -31,7 +31,7 @@ export default function TopBar({ nodes, onPick, showNpc, setShowNpc, groupByNati
       <div className="search">
         <span className="search-icon">⌕</span>
         <kbd className="search-kbd">/</kbd>
-        <input ref={box} value={q} placeholder="Search characters or factions"
+        <input ref={box} value={q} placeholder="Search a character, title or faction"
           onChange={(e) => { setQ(e.target.value); setOpen(true); setIdx(0) }}
           onFocus={() => setOpen(true)} onBlur={() => setTimeout(() => setOpen(false), 150)}
           onKeyDown={(e) => {
@@ -55,11 +55,15 @@ export default function TopBar({ nodes, onPick, showNpc, setShowNpc, groupByNati
       </div>
 
       <div className="controls">
+        <button className={'pill accent' + (pathOpen ? ' on' : '')} onClick={onPath} title="Find the chain of relationships between two characters">
+          ⟷ Connect two
+        </button>
+        <button className="pill" onClick={onSurprise} title="Open a random relationship">✦ Surprise me</button>
         <button className={'pill' + (showNpc ? ' on' : '')} onClick={() => setShowNpc(!showNpc)} title="Story NPCs who talk with several Resonators">
           <i className="dot" /> NPCs
         </button>
         <button className={'pill' + (groupByNation ? ' on' : '')} onClick={() => setGroupByNation(!groupByNation)} title="Cluster by home nation">
-          <i className="dot" /> Group by nation
+          <i className="dot" /> By nation
         </button>
         <button className="pill gold" onClick={onRules}>How it works</button>
         <span className="stat">{stats.nodes} characters · {stats.links} links</span>

@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "data": "python3 -I scripts/fetch_wiki.py && python3 -I scripts/build_data.py && python3 -I scripts/fetch_wiki.py && python3 -I scripts/build_data.py && python3 -I scripts/download_portraits.py",
-    "data:refresh": "rm -rf scripts/raw && npm run data"
+    "data:refresh": "rm -rf scripts/raw && npm run data",
+    "data:relations": "python3 -I scripts/import_lore.py && python3 -I scripts/build_data.py && python3 -I scripts/download_portraits.py"
   },
   "dependencies": {
     "d3-force": "^3.0.0",

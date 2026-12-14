@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import Avatar from './Avatar'
 import { TIERS, TIER, QUEST_COLOR, bondLabel, facts, actLabel, isKin } from '../lib/tiers'
+import { relOf, BASIS } from '../lib/relations'
 import Timeline from './Timeline'
 import DeepLinks from './DeepLinks'
 
@@ -87,6 +88,23 @@ function QuestCard({ d, a, b, nodes, open: open0 }) {
   )
 }
 
+function Passage({ p, cited }) {
+  const [zh, setZh] = useState(false)
+  const who = p.speaker || p.speakerZh
+  return (
+    <figure className={'ev-card gt' + (cited ? ' cited' : '')}>
+      <figcaption>
+        <span className="kind">{cited ? 'Cited' : p.kind || 'Game text'}</span>
+        {who && <b>{who}</b>}
+        {p.zh && <button className="zh-toggle" onClick={() => setZh(!zh)}>{zh ? 'EN' : '中文'}</button>}
+      </figcaption>
+      <blockquote>{zh ? p.zh : p.text}</blockquote>
+      <div className="gt-meta">{[p.version, p.textKey].filter(Boolean).join(' · ')}
+        {p.url && <a className="src" href={p.url} target="_blank" rel="noreferrer" title="Search the text ID to reproduce"> text searcher ↗</a>}</div>
+    </figure>
+  )
+}
+
 function Chat({ lines, a, b, nodes, phone }) {
   return (
             <div className={'chat' + (phone ? ' phone' : '')}>
@@ -115,9 +133,11 @@ export default function RelationPanel({ link, nodes, perspective, onBack, onClos
   const vlA = link.voiceline.filter((v) => v.from === a)
   const vlB = link.voiceline.filter((v) => v.from === b)
   const strength = Math.min(100, Math.round((Math.log2(1 + link.score) / Math.log2(1 + 260)) * 100))
+  const r = relOf(link), rel = link.rel || {}
+  const basis = BASIS[rel.basis] || BASIS.inferred
 
   return (
-    <motion.aside className="panel relation" {...panelAnim}>
+    <motion.aside className="panel relation" {...panelAnim} style={{ '--rc': r.color }}>
       <div className="rel-top">
         <button className="back" onClick={onBack}>← {perspective || a}</button>
         <button className="close" onClick={onClose} aria-label="Close">✕</button>
@@ -132,15 +152,15 @@ export default function RelationPanel({ link, nodes, perspective, onBack, onClos
           <svg viewBox="0 0 120 40" preserveAspectRatio="none">
             <defs>
               <linearGradient id="rl" x1="0" x2="1">
-                <stop offset="0" stopColor={TIER[link.strongest].color} stopOpacity=".2" />
-                <stop offset=".5" stopColor={TIER[link.strongest].color} />
-                <stop offset="1" stopColor={TIER[link.strongest].color} stopOpacity=".2" />
+                <stop offset="0" stopColor={r.color} stopOpacity=".2" />
+                <stop offset=".5" stopColor={r.color} />
+                <stop offset="1" stopColor={r.color} stopOpacity=".2" />
               </linearGradient>
             </defs>
             <path d="M0 20 Q60 2 120 20" className="flow" stroke="url(#rl)" />
             <path d="M0 20 Q60 38 120 20" className="flow rev" stroke="url(#rl)" />
           </svg>
-          <span className="rel-strength" style={{ '--c': TIER[link.strongest].color }}>{strength}<small>bond</small></span>
+          <span className="rel-strength" style={{ '--c': r.color }} title="Bond strength, from the amount of evidence">{strength}<small>bond</small></span>
         </div>
         <button className="rel-person" onClick={() => onPickNode(b)}>
           <Avatar node={B} size={72} glow />
@@ -148,10 +168,16 @@ export default function RelationPanel({ link, nodes, perspective, onBack, onClos
         </button>
       </div>
 
-      <motion.div className="rel-label" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
-        {bondLabel(link)}
+      <motion.div className="rel-type" style={{ '--c': r.color }} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }} title={r.rule}>
+        <span>{r.icon}</span>{r.key}
       </motion.div>
-      <p className="rel-desc">{facts(link, a, b).map((f, i) => <span key={i}>{f}</span>)}</p>
+      {rel.name && rel.name !== r.key && <motion.h3 className="rel-name" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }}>{rel.name}</motion.h3>}
+      {rel.ctx && <motion.p className="rel-ctx" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}>{rel.ctx}</motion.p>}
+      <p className="rel-desc">
+        <span className={'basis ' + (rel.basis || 'inferred')} title={basis.title}>{basis.label}</span>
+        <span className="evlabel">{bondLabel(link)}</span>
+        {facts(link, a, b).map((f, i) => <span key={i}>{f}</span>)}
+      </p>
 
       <div className="tier-strip">
         {TIERS.map((x) => (
@@ -162,6 +188,7 @@ export default function RelationPanel({ link, nodes, perspective, onBack, onClos
       </div>
 
       <div className="ev-scroll">
+        {rel.cited?.length > 0 && <div className="cited">{rel.cited.map((p) => <Passage key={p.textKey} p={p} cited />)}</div>}
         <Timeline items={link.timeline} />
         {/* Rover is addressed by name constantly, so name-drops of Rover aren't counted:
             for Rover pairs only the WavesLine split is meaningful */}
@@ -258,8 +285,17 @@ export default function RelationPanel({ link, nodes, perspective, onBack, onClos
             </div>
           </Section>
         )}
+        {rel.gameText?.length > 0 && (
+          <section className="ev-section" style={{ '--c': '#d4a6ff' }}>
+            <div className="ev-head static"><span className="ev-icon">❝</span><span className="ev-title">In-game text</span><span className="ev-count">{rel.gameTextTotal}</span></div>
+            <div className="ev-body">
+              {rel.gameText.map((p) => <Passage key={p.textKey} p={p} />)}
+              {rel.gameTextTotal > rel.gameText.length && <div className="ev-rule">{rel.gameTextTotal - rel.gameText.length} more passages in Echo Codex.</div>}
+            </div>
+          </section>
+        )}
         <DeepLinks people={[A, B]} />
-        <div className="ev-foot">Quotes from the Wuthering Waves Fandom wiki.</div>
+        <div className="ev-foot">Quotes from the Wuthering Waves Fandom wiki and the game text. Relationship names are reviewed in Echo Codex{rel.basis === 'inferred' ? '; this one is inferred from shared quests and affiliations' : ''}.</div>
       </div>
     </motion.aside>
   )
