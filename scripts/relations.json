@@ -7,7 +7,7 @@
 "name": "Black Shores analyst",
 "ctx": "Aalto notes Abby can absorb Threnodian frequencies and act as a temporary host.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -71,7 +71,7 @@
 "name": "Business contacts",
 "ctx": "Calcharo's Ghost Hounds do clean business with Aalto, and Calcharo refers clients to him.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -81,7 +81,7 @@
 "name": "Black Shores colleagues",
 "ctx": "Camellya respects Aalto's mind games but finds him too reliant on trickery to be a worthy opponent.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -292,16 +292,6 @@
 ],
 "gameTextTotal": 1
 },
-"Aalto|Mornye": {
-"type": "Acquaintances",
-"name": "Visitor",
-"ctx": "Aalto sits in on Professor Mornye's lecture.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Aalto|Mortefi": {
 "type": "Acquaintances",
 "name": "By reputation",
@@ -469,7 +459,7 @@
 "name": "Acquaintances",
 "ctx": "Aalto, an information broker, admires how Yangyang reads the \"Streams\".",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -507,16 +497,6 @@
 }
 ],
 "gameTextTotal": 1
-},
-"Abby|Aemeath": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Abby tries to stop Aemeath's frequency from leaking.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Abby|Augusta": {
 "type": "Acquaintances",
@@ -615,16 +595,6 @@
 }
 ],
 "gameTextTotal": 2
-},
-"Abby|Camellya": {
-"type": "Colleagues",
-"name": "Black Shores acquaintances",
-"ctx": "Camellya cuts Abby's photo time short.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Abby|Cantarella": {
 "type": "Acquaintances",
@@ -756,16 +726,6 @@
 ],
 "gameTextTotal": 1
 },
-"Abby|Ciaccona": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Abby and Ciaccona share hopes for Ragunna's rebuilding.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Abby|Cosmos": {
 "type": "Allies",
 "name": "Dream-link testers",
@@ -850,28 +810,6 @@
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
-},
-"Abby|Fenrico": {
-"type": "Acquaintances",
-"name": "Acquaintances",
-"ctx": "Fenrico greets Rover and Abby as the Righteous One's party.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "HD_CZRGJWJQ_5_17",
-"kind": "Dialogue",
-"speaker": "Abby",
-"speakerZh": "阿布",
-"chapter": "剧情_2.3肉鸽局外对话事件_5_1",
-"version": "2.5版本",
-"text": "\"It went down exactly the way I thought it would. Knew Fenrico was up to no-good right from the start!\"",
-"zh": "“这电影我猜得果然没错，芬莱克这家伙……哼，我一眼就看出他不是好人！”",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
 },
 "Abby|Fulmine": {
 "type": "Acquaintances",
@@ -967,16 +905,6 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Abby|Lenore": {
-"type": "Acquaintances",
-"name": "Acquaintances",
-"ctx": "Abby wonders whether the Sentinel cares about Lenore's small worries.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Abby|Lily": {
 "type": "Acquaintances",
 "name": "Met aboard the train",
@@ -1041,22 +969,12 @@
 ],
 "gameTextTotal": 1
 },
-"Abby|Lynae": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Abby and Lynae deal with the Voidworm together in the Frostlands.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Abby|Margherita": {
 "type": "Acquaintances",
 "name": "Food fan",
 "ctx": "Abby can't wait to eat at Margherita's.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -1288,16 +1206,6 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Abby|Sigrika": {
-"type": "Friends",
-"name": "Friends",
-"ctx": "Sigrika laughs at Abby sounding like a Soliskin.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Abby|Suisui": {
 "type": "Friends",
 "name": "Friends",
@@ -1493,22 +1401,12 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Aemeath|Chisa": {
-"type": "Friends",
-"name": "Friends",
-"ctx": "Aemeath and Chisa part with the promise of a new beginning together.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Aemeath|Denia": {
 "type": "Acquaintances",
 "name": "Admirer",
 "ctx": "Denia recognises Aemeath as the Academy's legendary \"Fleet Snowfluff\".",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -1528,7 +1426,7 @@
 "name": "Mentor & student",
 "ctx": "Lucilla admires Aemeath's steel and works to bring her back.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -1548,7 +1446,7 @@
 "name": "Schoolmates",
 "ctx": "Startorch schoolmates.",
 "basis": "inferred",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -1969,16 +1867,6 @@
 ],
 "gameTextTotal": 2
 },
-"Augusta|Brant": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Augusta and Brant regroup with Rover against the Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Augusta|Buling": {
 "type": "Acquaintances",
 "name": "Grateful acquaintances",
@@ -2206,22 +2094,12 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Augusta|Phoebe": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Augusta and Phoebe entered the Dark Tide together, protected by its Echoes.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Augusta|Qiuyuan": {
 "type": "Acquaintances",
 "name": "Acquaintances",
 "ctx": "Augusta asks after the Huanglong swordsman Qiuyuan.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -2335,16 +2213,6 @@
 }
 ],
 "gameTextTotal": 2
-},
-"Avidius|Carlotta": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Carlotta warns Avidius about the enemy's abnormal abilities.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Avidius|Cileli": {
 "type": "Mentioned in game text",
@@ -2713,7 +2581,7 @@
 "name": "Respect",
 "ctx": "Jiyan respects Baizhi as one of the few who have found their calling.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -3322,7 +3190,7 @@
 "name": "Sympathetic observer",
 "ctx": "Brant wonders who Cartethyia really is beyond the Order's tales of saint or sinner.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -3344,27 +3212,7 @@
 "name": "Fellow performers",
 "ctx": "The bard wonders whether the captain's adventures will make history.",
 "basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Brant|Galbrena": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Brant's crew helps Galbrena clear the residual Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Brant|Iuno": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Brant and Iuno clean up after the Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -3461,7 +3309,7 @@
 "name": "Admirer",
 "ctx": "Phoebe sees in Brant the free adventurer from her mother's stories.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -3591,7 +3439,7 @@
 "name": "Mutual respect",
 "ctx": "Brant admires Zani for being true to herself; Zani envies his freedom.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -3667,28 +3515,6 @@
 "version": "2.8版本",
 "text": "From Shorekeeper, you learn that no other guests are expected. Of everyone invited, only Shorekeeper, Encore, and Buling were able to come. Encore turned down the invite, choosing instead to finish the homework assigned by the Tethys System. Her newfound dedication to studying might be because Chisa tutored her in math during her time spent in the Haven of Sprouts...",
 "zh": "你在守岸人处得知接下来大概没有其他客人了。原来你给的邀请名单上，今天还留在黑海岸的只有守岸人、安可和卜灵。安可不知为何拒绝了派对的邀请，决心要完成泰缇斯系统布置的作业。究其原因，或许是因为千咲在新枝地休养时曾给安可辅导过数学习题……",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
-},
-"Buling|Iuno": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Buling and Iuno look for a way through the Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "Main_Linaxita_2_9_500_1",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_2_6_狄斯台地主线_上半_2_18_1",
-"version": "2.6版本",
-"text": "The Sovereign's power grows exponentially after absorbing the pure Dark Tide frequencies sealed within Oak Hollow and the surrounding frequencies of deceased souls in Murmurstown. It now seeks to uproot the Earthrend Wedge and unleash the full force of the Dark Tide being suppressed beneath the Sanguis Plateaus. Rinascita teeters on the brink of catastrophe.\n\nHowever, Buling identifies a weakness in the Sovereign. Iuno proposes a plan to use the Anchor Stones to disrupt its internal frequency and reclaim control of the Wedge. To buy time for the plan to work, Iuno offers to put her own existence on the line by using her Forte to keep the Sovereign exposed. \n\nAs the final battle approaches, she tells you that your \"unknowable fate\" might be the key to overcoming the crisis. She implores that you stand with Augusta until the very end.",
-"zh": "在被尘封于橡树洞中的纯净黑潮频率的加持下，伪作的神王完成了瞬间的成长，它一举融合了呓语镇内大量亡故生灵的频率，并试图调集全部力量，控制、拔除彻地之楔，释放所有被压制于桑古伊斯狩原之下的黑潮。黎那汐塔危在旦夕。\n面对绝境，卜灵结合卜算与泰缇斯系统提供的数据，分析出神王的弱点隐藏于其身形之内，黎那汐塔尚有一线生机。听闻这一线索，尤诺表示或可借助定向锚的力场，从神王的体内瓦解其形态，趁神王频率不稳之际夺回彻地之楔的控制权。为了确保计划能够顺利推进，尤诺不顾自身安危，决心再次消耗共鸣力维持神王显化，为你与奥古斯塔争取将定向锚送入神王内部的机会。\n决战将至，临别之际，尤诺提及也许你那“不可知的命运”正是扭转危机的关键。她请求你，无论如何都要坚定地信任奥古斯塔，与她并肩战斗到最后一刻。",
 "url": "https://mc.yakitahome.com/search"
 }
 ],
@@ -3998,16 +3824,6 @@
 ],
 "gameTextTotal": 1
 },
-"Calcharo|Yangyang": {
-"type": "Acquaintances",
-"name": "Acquaintances",
-"ctx": "Calcharo stays behind while Yangyang calls Rover to the festival.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Calcharo|Yinlin": {
 "type": "Rivals",
 "name": "Infiltrator & target",
@@ -4022,16 +3838,6 @@
 "type": "Acquaintances",
 "name": "Referral",
 "ctx": "Zani refers Calcharo for a job, for the referral bonus.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Camellya|Changli": {
-"type": "Allies",
-"name": "Battle partners",
-"ctx": "Camellya relishes fighting alongside Changli.",
 "basis": "stated",
 "tier": "dialogue",
 "cited": [],
@@ -4065,7 +3871,7 @@
 "name": "Black Shores colleagues",
 "ctx": "Camellya hopes story-loving Encore grows into a strong opponent one day.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -4330,16 +4136,6 @@
 "gameText": [],
 "gameTextTotal": 1
 },
-"Cantarella|Ciaccona": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Cantarella and Ciaccona defend Ragunna side by side.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Cantarella|Fenrico": {
 "type": "Acquaintances",
 "name": "Ragunna's powers",
@@ -4384,32 +4180,12 @@
 ],
 "gameTextTotal": 1
 },
-"Cantarella|Iuno": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Cantarella's potions support Iuno's plan with the Anchor Stone.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Cantarella|Jué": {
 "type": "Allies",
 "name": "Plea for help",
 "ctx": "Cantarella asks Rover to bring Jué to Rinascita to save Imperator.",
 "basis": "stated",
 "tier": "mention",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Cantarella|Lupa": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Cantarella brews potions to carry the party into the Journey.",
-"basis": "stated",
-"tier": "dialogue",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -4474,7 +4250,7 @@
 "name": "Amused onlooker",
 "ctx": "Cantarella finds Roccia, the girl with the giant box, fascinating.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -4613,7 +4389,7 @@
 "name": "Exposed impostor",
 "ctx": "Carlotta saw through the thing masquerading as Fenrico after he was slain.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -4657,17 +4433,7 @@
 "name": "Admiration",
 "ctx": "Iuno admires how Carlotta's family keeps bringing new things to Septimont and Ragunna.",
 "basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Carlotta|Lupa": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Carlotta and Lupa plan the push into the Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -4758,28 +4524,6 @@
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
-},
-"Carlotta|Qiuyuan": {
-"type": "Acquaintances",
-"name": "Introduction",
-"ctx": "Carlotta meets Qiuyuan, who saved Sir Leon.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "HRT_Rinascita_Interludes_203_32",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_2_7_黎那汐塔主线_下半_2_4",
-"version": "2.7版本",
-"text": "Qiuyuan fights alone, driving back Tidespawn in the streets and rescuing an Acolyte in the middle of evacuating civilians. Carlotta and the others soon arrive to help, guiding the civilians to seek sanctuary at the Cathedral of Mercury and Averardo Vault. Because Qiuyuan is not from Rinascita, the Dark Tide does not harm him. Instead, it allows him to sense you in pursuit of Galbrena, far away in Avinoleum...",
-"zh": "仇远以一人之力击退了商店街前的黑潮造物，救下疏散民众的修会教士。此时珂莱塔等人也支援过来，将民众向水星天教堂以及更远的埃弗拉德金库撤离。由于仇远不是黎那汐塔人，那黑潮似乎对他没什么危害，反而能让他透过黑潮，感知到你正在阿维纽林追逐嘉贝莉娜……",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
 },
 "Carlotta|Roccia": {
 "type": "Superior & subordinate",
@@ -4872,16 +4616,6 @@
 "type": "Superior & subordinate",
 "name": "Montelli heir & employee",
 "ctx": "Zani works for the Montelli family, which Carlotta represents; together they back Rover.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Cartethyia|Changli": {
-"type": "Acquaintances",
-"name": "Event acquaintances",
-"ctx": "Changli and Cartethyia clash in temperament during a comedy event.",
 "basis": "stated",
 "tier": "dialogue",
 "cited": [],
@@ -5008,16 +4742,6 @@
 ],
 "gameTextTotal": 2
 },
-"Cartethyia|Iuno": {
-"type": "Allies",
-"name": "Uneasy allies",
-"ctx": "Iuno doesn't forget Cartethyia's transgression, but works with her.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Cartethyia|Jinhsi": {
 "type": "Allies",
 "name": "Event hosts",
@@ -5119,7 +4843,7 @@
 "name": "Envious observer",
 "ctx": "Phrolova envies Cartethyia: a creation of Divinity with a fully human will.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -5660,16 +5384,6 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Changli|Zani": {
-"type": "Acquaintances",
-"name": "Event acquaintances",
-"ctx": "Changli and Zani share a comedy event.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Changli|Zhezhi": {
 "type": "Allies",
 "name": "Allies",
@@ -5938,7 +5652,7 @@
 "name": "Student & President",
 "ctx": "Chisa's family took Academy posts from President Lucilla while she was missing; she relies on Lucilla's reports.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -6275,7 +5989,7 @@
 "name": "Patroller & Magistrate",
 "ctx": "Jinhsi sent Chixia and Yangyang to investigate the disappearances at Xuanfang.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -6601,7 +6315,7 @@
 "name": "Patient & researcher",
 "ctx": "Xiangli Yao credits Baizhi with stabilising Chixia after her injuries.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -6718,7 +6432,7 @@
 "name": "Friends",
 "ctx": "Chixia invited shy Zhezhi to dinner, which turned out to be a huge gathering.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -6833,16 +6547,6 @@
 ],
 "gameTextTotal": 1
 },
-"Ciaccona|Iuno": {
-"type": "Friends",
-"name": "Friends",
-"ctx": "Iuno asks Ciaccona to come back soon, \"for everyone else's sake\".",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Ciaccona|Lenore": {
 "type": "Mentioned in game text",
 "name": "Mentioned in game text",
@@ -6925,7 +6629,7 @@
 "name": "Protective silence",
 "ctx": "Ciaccona keeps the Order's truths from Phoebe after seeing her devotion.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -6951,16 +6655,6 @@
 }
 ],
 "gameTextTotal": 1
-},
-"Ciaccona|Roccia": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Roccia and Ciaccona help rebuild Ragunna.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Ciaccona|Rover": {
 "type": "Allies",
@@ -7044,7 +6738,7 @@
 "name": "Bard & listener",
 "ctx": "Zani has heard Ciaccona sing Rinascita's old folklore and asked her about the age of heroes.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -7288,28 +6982,6 @@
 }
 ],
 "gameTextTotal": 3
-},
-"Cristoforo|Lupa": {
-"type": "Enemies",
-"name": "Manipulator & target",
-"ctx": "Cristoforo frames Lupa's fate in his \"weaving time beneath the tide\".",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "MAIN_RYAM_61_31",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_2_4_七丘主线_上2_5_9",
-"version": "2.4版本",
-"text": "You and Lupa emerge victorious, but the strange events you just experienced go unnoticed by the crowds.\n\nMeanwhile, in an unknown place, Cartethyia steps into the same arena, her sword aimed at the playwright Cristoforo.\n\nYou and Cartethyia stand together, unknowingly united in the light and shadow of glory, fighting side by side in a battle that no one is aware of. The story is far from over.",
-"zh": "你和露帕获得了胜利，但刚才你所经历的一切异常，除你之外似乎都无人得见。\n而在你所不可知的另一侧，卡提希娅踏上与你同在一处的竞技场，剑指剧作家克里斯托弗。\n你与卡提希娅处在荣耀的光与暗中，以无人知晓的方式并肩而战。故事，尚未走到结局。",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
 },
 "Cristoforo|Luuk Herssen": {
 "type": "Acquaintances",
@@ -7629,7 +7301,7 @@
 "name": "President & lost student",
 "ctx": "Lucilla blames herself for not seeing what Denia hid; Denia went missing among the Fractsidus.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -7651,7 +7323,7 @@
 "name": "Hidden Fractsidus ties",
 "ctx": "Both have Fractsidus ties in their profiles; Luuk hints that the truth comes to light.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -7980,28 +7652,6 @@
 ],
 "gameTextTotal": 1
 },
-"Encore|Taoqi": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Taoqi briefs Rover while Encore worries for their safety during the outbreak.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "Huanglong_main_1_7_19_61",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_新主线_第五章1_2_1",
-"version": "1.4版本",
-"text": "You find Taoqi overseeing border defenses. Aalto is also present. The protective barrier against the Retroact Rain is under urgent repair, but the onslaught of Tacet Discords continues. Aalto and Encore must return to the Black Shores to warn of the impending revival of the Threnodian, while those remaining prepare for battle.",
-"zh": "你来到城防负责人桃祈处，秋水也在这里。用以抵挡“溯洄雨”影响的防护罩虽然已经在紧急修复，但面对接连袭来的残象潮依然危险。秋水与安可必须立刻赶回黑海岸将今州鸣式即将复苏的警报知会各地。而留下的每个人都将投入到这场与今州共存亡的战斗中。",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
-},
 "Encore|Trilan": {
 "type": "Mentioned in game text",
 "name": "Mentioned in game text",
@@ -8104,16 +7754,6 @@
 "type": "Allies",
 "name": "Battle partners",
 "ctx": "Encore and Yinlin face the \"Big Bad Demon\" together.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
-"Encore|Zhezhi": {
-"type": "Friends",
-"name": "Friends",
-"ctx": "Encore drags camera-shy Zhezhi into photos.",
 "basis": "stated",
 "tier": "dialogue",
 "cited": [],
@@ -8646,22 +8286,12 @@
 ],
 "gameTextTotal": 1
 },
-"Galbrena|Margherita": {
-"type": "Acquaintances",
-"name": "Customer",
-"ctx": "Margherita gives Galbrena double scoops on the house.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Galbrena|Phoebe": {
 "type": "Acquaintances",
 "name": "Acquaintances",
 "ctx": "Phoebe keeps track of where Galbrena went.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -8677,39 +8307,6 @@
 }
 ],
 "gameTextTotal": 1
-},
-"Galbrena|Qiuyuan": {
-"type": "Allies",
-"name": "Fellow hunters",
-"ctx": "Galbrena and Qiuyuan both hunt Cristoforo, who escaped them.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "HRT_Rinascita_Interludes_203_32",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_2_7_黎那汐塔主线_下半_2_4",
-"version": "2.7版本",
-"text": "Qiuyuan fights alone, driving back Tidespawn in the streets and rescuing an Acolyte in the middle of evacuating civilians. Carlotta and the others soon arrive to help, guiding the civilians to seek sanctuary at the Cathedral of Mercury and Averardo Vault. Because Qiuyuan is not from Rinascita, the Dark Tide does not harm him. Instead, it allows him to sense you in pursuit of Galbrena, far away in Avinoleum...",
-"zh": "仇远以一人之力击退了商店街前的黑潮造物，救下疏散民众的修会教士。此时珂莱塔等人也支援过来，将民众向水星天教堂以及更远的埃弗拉德金库撤离。由于仇远不是黎那汐塔人，那黑潮似乎对他没什么危害，反而能让他透过黑潮，感知到你正在阿维纽林追逐嘉贝莉娜……",
-"url": "https://mc.yakitahome.com/search"
-},
-{
-"textKey": "HRT_Rinascita_Interludes_302_53",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_2_7_黎那汐塔主线_下半_9_1",
-"version": "2.7版本",
-"text": "Qiuyuan arrives in Avinoleum. By then, Cartethyia has already been killed by Galbrena, and you have left in pursuit. Only Cantarella remains. She recognizes Qiuyuan as a former high official of Mingting. He tells her someone in Mingting has sent him to aid you, and through his Mindsight ability, he perceives the Mark of the Dark Tide clinging to you...",
-"zh": "仇远抵达阿维纽林。只是等他赶到时，卡提希娅已被嘉贝莉娜所杀，你也追赶嘉贝莉娜离开了阿维纽林，只有留守的坎特蕾拉。坎特蕾拉认出仇远曾在明庭身居要职，仇远表示是明庭有人要他来帮助你，他又依照自己的“心镜”觉察到你已经与黑潮有了联系……",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 2
 },
 "Galbrena|Rover": {
 "type": "Colleagues",
@@ -8765,16 +8362,6 @@
 }
 ],
 "gameTextTotal": 4
-},
-"Galbrena|Scar": {
-"type": "Enemies",
-"name": "Enemies",
-"ctx": "Galbrena stands against Scar during the Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Galbrena|Zani": {
 "type": "Allies",
@@ -8995,16 +8582,6 @@
 }
 ],
 "gameTextTotal": 4
-},
-"Hiyuki|Luuk Herssen": {
-"type": "Colleagues",
-"name": "Colleagues",
-"ctx": "Luuk sees Hiyuki off and asks her to keep in touch.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Hiyuki|Lynae": {
 "type": "Acquaintances",
@@ -9569,16 +9146,6 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Iuno|Qiuyuan": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Qiuyuan and Iuno deal with the aftermath of the Dark Tide.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Iuno|Rover": {
 "type": "Allies",
 "name": "Allies",
@@ -9611,16 +9178,6 @@
 }
 ],
 "gameTextTotal": 2
-},
-"Iuno|Scar": {
-"type": "Enemies",
-"name": "Enemies",
-"ctx": "Scar taunts Septimont's gladiators while Iuno tracks his frequency.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Jadie|Jingran": {
 "type": "Allies",
@@ -10021,16 +9578,6 @@
 }
 ],
 "gameTextTotal": 1
-},
-"Jingran|Ruoyun": {
-"type": "Allies",
-"name": "Allies in the Hold",
-"ctx": "Jingran tells the legend of Xuanfang's Celestials, the Savantae crew who built the Hold, just as Ruoyun notices her knowledge restrictions lifting.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Jingran|Suisui": {
 "type": "Acquaintances",
@@ -10857,16 +10404,6 @@
 "gameText": [],
 "gameTextTotal": 0
 },
-"Jué|Xinyi": {
-"type": "Superior & subordinate",
-"name": "Sentinel & mayor",
-"ctx": "Xinyi keeps watch over Jué's Mt. Firmament and counsels Jinhsi on virtue.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Jué|Yangyang": {
 "type": "Acquaintances",
 "name": "Sentinel & citizen",
@@ -11316,39 +10853,6 @@
 }
 ],
 "gameTextTotal": 1
-},
-"Liangyu|Suisui": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Liangyu and Suisui weigh Muyu's motives against the Sentinel.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "Main_HuangLong_SYYLFML_260_48",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_3_5_拉海洛今州_53_13",
-"version": "3.5版本",
-"text": "Guided by the Rafter Kite, you manage to escape the fog but lose contact with Suisui. Nearby, you encounter Liangyu, a Xuanfang Warden. She explains that rogue Autopuppets and escaped Tacet Discords are now threatening the land, but that she had traveled with Yangyang days prior and the letter Suisui found was indeed written by Yangyang.",
-"zh": "你在梁鸢的带领下成功走出了迷雾，却在途中与穗穗失散。此时，一名名叫椋羽的定玄卫正在井栈附近徘徊，经过与她的交流，你得知了玄方地界此刻正在经历的危机——机傀叛乱，残象外逃。好消息是，几天之前，秧秧曾与椋羽同行过一段时间，而穗穗此前发现的信件，似乎正是秧秧所写。",
-"url": "https://mc.yakitahome.com/search"
-},
-{
-"textKey": "Main_HuangLong_XLZHDLY_270_31",
-"kind": "Quest summary",
-"speaker": "",
-"speakerZh": "",
-"chapter": "跳过总结_剧情_3_5_玄方城_决战_4_1_1",
-"version": "3.5版本",
-"text": "You, Yangyang, and Suisui exchange the intel you have gathered. Piecing the clues together, Suisui believes that Zhuojun Atelier, a prominent Automata Mechanics organization based in Mengzhou, is heavily implicated. To gather more evidence, you seek out the Warden Commander and Liangyu.",
-"zh": "你与秧秧、穗穗各自交换了取得的信息。结合已有的情报，穗穗认为扎根于梦州的机关术组织——琢钧堂有着重大嫌疑，为了取得更多的线索，你们决定去寻找定玄卫长与椋羽。",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 2
 },
 "Liangyu|Suoming": {
 "type": "Colleagues",
@@ -11812,16 +11316,6 @@
 ],
 "gameTextTotal": 1
 },
-"Lingyang|Verina": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Verina and the Liondance Troupe join Jinzhou's defence.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
-},
 "Lingyang|Xiuyi": {
 "type": "Mentioned in game text",
 "name": "Mentioned in game text",
@@ -12229,7 +11723,7 @@
 "name": "President & student",
 "ctx": "Lynae is on a \"watchlist\" and tries not to break President Lucilla's rules.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [
 {
@@ -12751,7 +12245,7 @@
 "name": "Doctor & former patient",
 "ctx": "Mornye was a regular at Dr. Herssen's infirmary as a student; now they are colleagues.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -12783,7 +12277,7 @@
 "name": "Doctor & patient",
 "ctx": "Rebecca warmed to Dr. Luuk, who patches people up, minds included.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -13328,7 +12822,7 @@
 "name": "Professor & student",
 "ctx": "Mornye finds Sigrika conscientious to a fault; Sigrika helps her at the Reactor Drive.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -14259,50 +13753,6 @@
 }
 ],
 "gameTextTotal": 2
-},
-"Qiuyuan|Xiangli Yao": {
-"type": "Acquaintances",
-"name": "Event acquaintances",
-"ctx": "Qiuyuan and Xiangli Yao plan together during an event.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "XDQY_3_1",
-"kind": "Dialogue",
-"speaker": "",
-"speakerZh": "",
-"chapter": "剧情_弹珠3_1_1",
-"version": "3.3版本",
-"text": "After bidding farewell to Zhezhi, Qiuyuan, and Xiangli Yao, you resume your exploration with unsolved questions.",
-"zh": "与折枝、仇远以及相里要告别后，你怀揣着满腹疑思，再次踏上旅途。",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
-},
-"Qiuyuan|Zhezhi": {
-"type": "Acquaintances",
-"name": "Event acquaintances",
-"ctx": "Qiuyuan and Zhezhi plan together during an event.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [
-{
-"textKey": "XDQY_3_1",
-"kind": "Dialogue",
-"speaker": "",
-"speakerZh": "",
-"chapter": "剧情_弹珠3_1_1",
-"version": "3.3版本",
-"text": "After bidding farewell to Zhezhi, Qiuyuan, and Xiangli Yao, you resume your exploration with unsolved questions.",
-"zh": "与折枝、仇远以及相里要告别后，你怀揣着满腹疑思，再次踏上旅途。",
-"url": "https://mc.yakitahome.com/search"
-}
-],
-"gameTextTotal": 1
 },
 "Quxiu|Yinlin": {
 "type": "Mentioned in game text",
@@ -15271,7 +14721,7 @@
 "name": "Misunderstanding",
 "ctx": "Suisui apologises to Sanhua for doubting her on arriving in Jinzhou.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "mention",
 "cited": [],
 "gameText": [],
 "gameTextTotal": 0
@@ -15576,7 +15026,7 @@
 "name": "Director & Outrider",
 "ctx": "Taoqi sends Yangyang with Rover; Yangyang admires her calm under pressure.",
 "basis": "stated",
-"tier": "dialogue",
+"tier": "voiceline",
 "cited": [],
 "gameText": [
 {
@@ -15876,16 +15326,6 @@
 }
 ],
 "gameTextTotal": 2
-},
-"Yinlin|Zhezhi": {
-"type": "Allies",
-"name": "Allies",
-"ctx": "Yinlin and Zhezhi fight the night's threat together.",
-"basis": "stated",
-"tier": "dialogue",
-"cited": [],
-"gameText": [],
-"gameTextTotal": 0
 },
 "Youhu|Zhezhi": {
 "type": "Acquaintances",

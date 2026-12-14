@@ -33,7 +33,7 @@ and open a random stated relationship (**Surprise me**).
 | Tier | Rule | Source on the wiki |
 |---|---|---|
 | ◆ Kinship | Listed as family/guardian/ward in the infobox | `Character` page infobox (`sibling`, `child`, `relative` + note) |
-| ❖ Story: direct conversation | A speaks and B replies right after in a quest's dialogue | Quest pages, `==Dialogue==` section |
+| ❖ Story: direct conversation | A and B speak to each other in a quest scene: they are the only two speaking, one names the other, or they go back and forth (A, B, A) without calling a third person present by name. Lines in a row from a group taking turns speaking to someone else (everyone saying goodbye to Rover) don't count | Quest pages, `==Dialogue==` section |
 | ♪ Voice line | A dedicated "About X" voice line (with playable audio) | `Character/Voicelines` |
 | ✦ Mention | Named in passing in another voice line or an official Character Story | `Character/Voicelines`, `Character/Backstory` |
 | ○ Shared scene | Both in the same quest without talking directly | Quest infobox `characters` + speakers |

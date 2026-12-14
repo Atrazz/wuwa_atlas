@@ -365,6 +365,49 @@ for name in NPCS:
 # ---------------------------------------------------------------- quests
 NAME_RE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in sorted(NODES, key=len, reverse=True) if n != "Rover") + r")(?![\w-])")
 namedrops = collections.defaultdict(list)
+ADDR_RE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in sorted(NODES, key=len, reverse=True)) + r")(?![\w-])")
+# a name used to address someone: "Ah, Rover, perfect timing", "Am I right, Rover?", "Professor Mornye." —
+# not a name used to talk about them ("Sir Avidius made it out")
+TITLE = r"(?:(?:Dr\.|Sir|Lady|Miss|Ms\.|Mr\.|Mrs\.|Professor|Master|Elder|Captain|Magistrate|General|Senior|Director|Commander)\s+)?"
+VOC_RE = re.compile(r"(?:^|[,—–:]\s*|[.!?…]\s+)" + TITLE + r"(" + "|".join(re.escape(n) for n in sorted(NODES, key=len, reverse=True)) + r")(?=\s*(?:[,.!?…—–]|$))")
+SENT = re.compile(r"(?<=[.!?…])\s+")
+
+
+def replies(dia):
+    """Indices i where dia[i + 1] answers dia[i]: two characters talking to each other.
+
+    Two lines in a row are not enough: in a group scene everyone often speaks to a third person in turn
+    (Chisa, then Aemeath, each saying goodbye to Rover). A pair of turns counts only when
+      - they are the only two speakers in the scene, or
+      - the reply names the first speaker, or the first turn names the replier, or
+      - they go back and forth (A, B, A or B, A, B), unless the handover is addressed to someone else who is
+        there: the last sentence before the reply, or the reply's first sentence, calls a third speaker by name.
+    Consecutive lines by one speaker form one turn; the index is the turn's last line."""
+    out = []
+    scene = []
+    for k, l in enumerate(dia + [None]):
+        if l is not None:
+            scene.append(k); continue
+        turns = []  # [speaker, whole text, first sentence, last sentence, last index]
+        for j in scene:
+            sp, t = dia[j][0], dia[j][1]
+            sents = SENT.split(t.strip()) or [t]
+            if turns and turns[-1][0] == sp: turns[-1][1] += " " + t; turns[-1][3] = sents[-1]; turns[-1][4] = j
+            else: turns.append([sp, t, sents[0], sents[-1], j])
+        speakers = {t[0] for t in turns}
+        voc = lambda text, me: {canon(m.group(1)) for m in VOC_RE.finditer(text)} & speakers - {me}
+        named = [{canon(m.group(1)) for m in ADDR_RE.finditer(t[1])} & speakers - {t[0]} for t in turns]
+        for x in range(len(turns) - 1):
+            ta, tb = turns[x], turns[x + 1]
+            a, b = ta[0], tb[0]
+            if a not in NODESET or b not in NODESET: continue
+            if len(speakers) == 2 or a in named[x + 1] or b in named[x]:
+                out.append(ta[4]); continue
+            back = (x > 0 and turns[x - 1][0] == b) or (x + 2 < len(turns) and turns[x + 2][0] == a)
+            if back and not (voc(ta[3], a) - {b}) and not (voc(tb[2], b) - {a}):
+                out.append(ta[4])
+        scene = []
+    return out
 
 for q in quests.values():
     dia = q["dialogue"]
@@ -383,11 +426,8 @@ for q in quests.values():
                 namedrops[(l[0], other, q["title"])].append((l[1], l[2], meta))
 
     exch = collections.defaultdict(list)
-    for i in range(len(dia) - 1):
-        a, b = dia[i], dia[i + 1]
-        if not a or not b or a[0] == b[0]: continue
-        if a[0] in NODESET and b[0] in NODESET:
-            exch[tuple(sorted((a[0], b[0])))].append(i)
+    for i in replies(dia):
+        exch[tuple(sorted((dia[i][0], dia[i + 1][0])))].append(i)
 
     for pair, idxs in exch.items():
         e = edge(*pair)
